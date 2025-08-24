@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Towards a 3D Transfer-based Black-box Attack via Critical Feature Guidance",
+    "authors": [
+      "Shuchao Pang",
+      "Zhenghan Chen",
+      "Shen Zhang",
+      "Liming Lu",
+      "Siyuan Liang",
+      "Anan Du",
+      "Yongbin Zhou"
+    ],
+    "published": "2025-08-21 15:31:51",
+    "summary": {
+      "Main research question/problem": "N/A",
+      "Key methodology/approach": "N/A",
+      "Main findings/results": "N/A",
+      "Significance/contribution": "N/A",
+      "raw_response": "{\n\"Main research question/problem\": \"Developing a transfer-based black-box attack method for 3D point clouds that can generate imperceptible and effective adversarial examples without requiring information about the target models.\",\n\"Key methodology/approach\": \"The proposed CFG (Critical Feature Guidance) method regularizes the search of adversarial point clouds by computing the importance of extracted features, prioritizing the corruption of critical features that are likely to be adopted by diverse architectures.\",\n\"Main findings/results\": \"Extensive experiments demonstrate that the proposed CFG outperforms state-of-the-art attack methods by a large margin on the ModelNet40 and ScanObjectNN benchmark datasets.\",\n\"Significance/contribution\": \"The paper contributes to the development of transfer-based black-box attacks for 3D point clouds, improving their effectiveness and imperceptibility without requiring information about the target models.\""
+    },
+    "pdf_url": "http://arxiv.org/pdf/2508.15650v1"
+  }
+]

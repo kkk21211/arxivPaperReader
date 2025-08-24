@@ -1,0 +1,21 @@
+[
+  {
+    "title": "Overview of complex organic molecule observations in protostellar systems",
+    "authors": [
+      "P. Nazari"
+    ],
+    "published": "2025-08-21 17:59:29",
+    "abstract": "Complex organic molecules (COMs) have been detected abundantly at various\nstages of star formation, particularly in the warm protostellar phase. The\nprogress in gas-phase measurements has been accelerated by the advent of the\nAtacama Large Millimeter/submillimeter Array and in ice measurements by the\nJames Webb Space Telescope. Particularly, the community has moved from\nsingle-source studies of COMs to statistical analyses because of these powerful\ninstruments. In this article, I review surveys that consider COMs in the gas\nand ice. The two takeaways from this review include; 1. Gas-phase abundance\nratios for some COMs show a small difference across many objects and the ice\nabundance ratios show similar or higher values to the gas, both pointing to the\nimportance of ice chemistry in COM formation, 2. Some COM ratios show larger\ndifferences across many objects which could be due to either chemical or\nphysical effects, thus both factors need to be considered when interpreting the\ndata.",
+    "pdf_url": "http://arxiv.org/pdf/2508.15771v1",
+    "arxiv_id": "2508.15771v1",
+    "categories": [
+      "astro-ph.GA"
+    ],
+    "summary": {
+      "Main research question/problem": "Complex organic molecule observations in protostellar systems are reviewed to explore their formation mechanisms.",
+      "Key methodology/approach": "Surveys of gas-phase and ice COM measurements were analyzed to identify trends and differences across various objects.",
+      "Main findings/results": "Gas-phase abundance ratios for some COMs show small differences, while ice abundance ratios show similar or higher values, highlighting the importance of ice chemistry in COM formation. Some COM ratios also exhibit larger differences across many objects, suggesting both chemical and physical effects.",
+      "Significance/contribution": "The study emphasizes the need to consider both chemical and physical factors when interpreting COM data, providing insights into their formation mechanisms."
+    }
+  }
+]

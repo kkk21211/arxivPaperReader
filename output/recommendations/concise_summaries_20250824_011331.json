@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Scaling Group Inference for Diverse and High-Quality Generation",
+    "authors": [
+      "Gaurav Parmar",
+      "Or Patashnik",
+      "Daniil Ostashev",
+      "Kuan-Chieh Wang",
+      "Kfir Aberman",
+      "Srinivasa Narasimhan",
+      "Jun-Yan Zhu"
+    ],
+    "published": "2025-08-21 17:59:57",
+    "summary": {
+      "main_research_question/problem": "How to improve both diversity and quality when generating multiple outputs (e.g., 4-8) for each prompt, rather than independent sampling which can lead to redundant results?",
+      "key_methodology/approach": {
+        "method name": "Scaling Group Inference",
+        "approach": "Formulate group inference as a quadratic integer assignment problem: candidate outputs are modeled as graph nodes, and a subset is selected to optimize sample quality (unary term) while maximizing group diversity (binary term). Progressive pruning of the candidate set using intermediate predictions allows for runtime efficiency.",
+        "key components": [
+          "quadratic integer assignment problem",
+          "progressive pruning"
+        ]
+      },
+      "main_findings/results": {
+        "results 1": "Significantly improves group diversity and quality compared to independent sampling baselines and recent inference algorithms",
+        "results 2": "Extensive experiments show that the method generalizes across a wide range of tasks, including text-to-image, image-to-image, image prompting, and video generation"
+      },
+      "significance/contribution": {
+        "contribution": "Enables generative models to treat multiple outputs as cohesive groups rather than independent samples",
+        "significance": "Improves both diversity and quality in generating multiple outputs, enabling users to explore a wider range of ideas and options"
+      }
+    },
+    "pdf_url": "http://arxiv.org/pdf/2508.15773v1"
+  }
+]
